@@ -1,0 +1,279 @@
+{
+  "dataset": "MQTT-IoT-IDS2020 uniflow (externo) - variante mejorada",
+  "variant": "improved: derived features + IsolationForest per transport protocol + benign-constant novelty rule",
+  "features_derived": [],
+  "benign_constant_columns_used_by_novelty_rule": [
+    "num_rst_flags",
+    "num_urg_flags"
+  ],
+  "train_clients": [
+    "10.0.0.11",
+    "10.0.0.12",
+    "10.0.0.13",
+    "10.0.0.14",
+    "10.0.0.15",
+    "10.0.0.16",
+    "10.0.0.17",
+    "10.0.0.21",
+    "10.0.0.5",
+    "10.0.0.8"
+  ],
+  "calibration_clients": [
+    "10.0.0.10",
+    "10.0.0.23",
+    "10.0.0.6",
+    "10.0.0.7"
+  ],
+  "threshold_rule": "cuantil 0.99 por protocolo sobre benignos de calibración (a priori)",
+  "thresholds_by_proto": {
+    "6": 0.2981858039816636,
+    "17": 0.28748689240229275
+  },
+  "calibration_fpr_check": 0.0016,
+  "pooled": {
+    "hybrid_if_plus_novelty": {
+      "tp": 34247,
+      "tn": 204284,
+      "fp": 66,
+      "fn": 85092,
+      "n": 323689,
+      "precision": 0.9981,
+      "recall": 0.287,
+      "f1": 0.4458,
+      "accuracy": 0.7369,
+      "fpr": 0.0003,
+      "recall_ci95": [
+        28.4,
+        29.0
+      ],
+      "fpr_ci95": [
+        0.0,
+        0.0
+      ],
+      "roc_auc_if_score": 0.9148
+    },
+    "if_only": {
+      "tp": 1,
+      "tn": 204284,
+      "fp": 66,
+      "fn": 119338,
+      "n": 323689,
+      "precision": 0.0149,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.6311,
+      "fpr": 0.0003,
+      "recall_ci95": [
+        0.0,
+        0.0
+      ],
+      "fpr_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "novelty_only": {
+      "tp": 34246,
+      "tn": 204350,
+      "fp": 0,
+      "fn": 85093,
+      "n": 323689,
+      "precision": 1.0,
+      "recall": 0.287,
+      "f1": 0.446,
+      "accuracy": 0.7371,
+      "fpr": 0.0,
+      "recall_ci95": [
+        28.4,
+        29.0
+      ],
+      "fpr_ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "per_scenario": {
+    "scan_A": {
+      "hybrid_if_plus_novelty": {
+        "tp": 19907,
+        "tn": 11561,
+        "fp": 0,
+        "fn": 19890,
+        "n": 51358,
+        "precision": 1.0,
+        "recall": 0.5002,
+        "f1": 0.6668,
+        "accuracy": 0.6127,
+        "fpr": 0.0,
+        "recall_ci95": [
+          49.5,
+          50.5
+        ],
+        "fpr_ci95": [
+          0.0,
+          0.0
+        ],
+        "attack_flows": 39797,
+        "benign_flows": 11561
+      },
+      "if_only": {
+        "tp": 0,
+        "tn": 11561,
+        "fp": 0,
+        "fn": 39797,
+        "n": 51358,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.2251,
+        "fpr": 0.0,
+        "recall_ci95": [
+          0.0,
+          0.0
+        ],
+        "fpr_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "scan_sU": {
+      "hybrid_if_plus_novelty": {
+        "tp": 2,
+        "tn": 34409,
+        "fp": 0,
+        "fn": 22434,
+        "n": 56845,
+        "precision": 1.0,
+        "recall": 0.0001,
+        "f1": 0.0002,
+        "accuracy": 0.6053,
+        "fpr": 0.0,
+        "recall_ci95": [
+          0.0,
+          0.0
+        ],
+        "fpr_ci95": [
+          0.0,
+          0.0
+        ],
+        "attack_flows": 22436,
+        "benign_flows": 34409
+      },
+      "if_only": {
+        "tp": 0,
+        "tn": 34409,
+        "fp": 0,
+        "fn": 22436,
+        "n": 56845,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.6053,
+        "fpr": 0.0,
+        "recall_ci95": [
+          0.0,
+          0.0
+        ],
+        "fpr_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "sparta": {
+      "hybrid_if_plus_novelty": {
+        "tp": 14337,
+        "tn": 154112,
+        "fp": 63,
+        "fn": 13895,
+        "n": 182407,
+        "precision": 0.9956,
+        "recall": 0.5078,
+        "f1": 0.6726,
+        "accuracy": 0.9235,
+        "fpr": 0.0004,
+        "recall_ci95": [
+          50.2,
+          51.4
+        ],
+        "fpr_ci95": [
+          0.0,
+          0.1
+        ],
+        "attack_flows": 28232,
+        "benign_flows": 154175
+      },
+      "if_only": {
+        "tp": 0,
+        "tn": 154112,
+        "fp": 63,
+        "fn": 28232,
+        "n": 182407,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.8449,
+        "fpr": 0.0004,
+        "recall_ci95": [
+          0.0,
+          0.0
+        ],
+        "fpr_ci95": [
+          0.0,
+          0.1
+        ]
+      }
+    },
+    "mqtt_bruteforce": {
+      "hybrid_if_plus_novelty": {
+        "tp": 1,
+        "tn": 4202,
+        "fp": 3,
+        "fn": 28873,
+        "n": 33079,
+        "precision": 0.25,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.1271,
+        "fpr": 0.0007,
+        "recall_ci95": [
+          0.0,
+          0.0
+        ],
+        "fpr_ci95": [
+          0.0,
+          0.2
+        ],
+        "attack_flows": 28874,
+        "benign_flows": 4205
+      },
+      "if_only": {
+        "tp": 1,
+        "tn": 4202,
+        "fp": 3,
+        "fn": 28873,
+        "n": 33079,
+        "precision": 0.25,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.1271,
+        "fpr": 0.0007,
+        "recall_ci95": [
+          0.0,
+          0.0
+        ],
+        "fpr_ci95": [
+          0.0,
+          0.2
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Misma advertencia que la variante baseline: dataset simulado sin Wi-Fi/TLS/CVE.",
+    "La variante se diseñó tras inspeccionar los cuatro ataques (diagnóstico de por qué IF fallaba en escaneos); no hay un conjunto de ataques reservado que no se haya visto durante el diseño. Los umbrales NO se ajustaron con ataques.",
+    "Los FP de mqtt_bruteforce provienen de DNS benigno de dispositivos no vistos (192.168.2.x): desplazamiento de dominio."
+  ]
+}

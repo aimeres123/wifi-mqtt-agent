@@ -1,0 +1,194 @@
+{
+  "dataset": "MQTT-IoT-IDS2020 biflow (externo; independiente de sintético/local/holdout)",
+  "unit_of_observation": "flujo bidireccional",
+  "features_used": [
+    "fwd_num_pkts",
+    "bwd_num_pkts",
+    "fwd_mean_iat",
+    "bwd_mean_iat",
+    "fwd_std_iat",
+    "bwd_std_iat",
+    "fwd_min_iat",
+    "bwd_min_iat",
+    "fwd_max_iat",
+    "bwd_max_iat",
+    "fwd_mean_pkt_len",
+    "bwd_mean_pkt_len",
+    "fwd_std_pkt_len",
+    "bwd_std_pkt_len",
+    "fwd_min_pkt_len",
+    "bwd_min_pkt_len",
+    "fwd_max_pkt_len",
+    "bwd_max_pkt_len",
+    "fwd_num_bytes",
+    "bwd_num_bytes",
+    "fwd_num_psh_flags",
+    "bwd_num_psh_flags",
+    "is_udp"
+  ],
+  "features_dropped_constant": [
+    "bwd_num_rst_flags",
+    "bwd_num_urg_flags",
+    "fwd_num_rst_flags",
+    "fwd_num_urg_flags"
+  ],
+  "excluded_identifiers": [
+    "ip_src",
+    "ip_dst",
+    "prt_src",
+    "prt_dst",
+    "proto"
+  ],
+  "preprocessing": "log1p -> StandardScaler -> IsolationForest(200, seed 42)",
+  "train_clients": [
+    "10.0.0.11",
+    "10.0.0.12",
+    "10.0.0.13",
+    "10.0.0.14",
+    "10.0.0.15",
+    "10.0.0.16",
+    "10.0.0.17",
+    "10.0.0.21",
+    "10.0.0.5",
+    "10.0.0.8"
+  ],
+  "calibration_clients": [
+    "10.0.0.10",
+    "10.0.0.23",
+    "10.0.0.6",
+    "10.0.0.7"
+  ],
+  "train_flows": 61147,
+  "calibration_flows": 24861,
+  "threshold_rule": "cuantil 0.95 de puntuaciones benignas de calibración (a priori)",
+  "threshold": 0.21677723283723782,
+  "calibration_fpr_check": 0.0483,
+  "pooled": {
+    "tp": 28926,
+    "tn": 98617,
+    "fp": 3753,
+    "fn": 42075,
+    "n": 173371,
+    "precision": 0.8852,
+    "recall": 0.4074,
+    "f1": 0.558,
+    "accuracy": 0.7357,
+    "fpr": 0.0367,
+    "recall_ci95": [
+      40.4,
+      41.1
+    ],
+    "fpr_ci95": [
+      3.6,
+      3.8
+    ],
+    "roc_auc": 0.9271,
+    "avg_precision": 0.8283
+  },
+  "per_scenario": {
+    "scan_A": {
+      "tp": 68,
+      "tn": 5631,
+      "fp": 155,
+      "fn": 19839,
+      "n": 25693,
+      "precision": 0.3049,
+      "recall": 0.0034,
+      "f1": 0.0067,
+      "accuracy": 0.2218,
+      "fpr": 0.0268,
+      "recall_ci95": [
+        0.3,
+        0.4
+      ],
+      "fpr_ci95": [
+        2.3,
+        3.1
+      ],
+      "attack_flows": 19907,
+      "benign_flows": 5786,
+      "roc_auc": 0.9071
+    },
+    "scan_sU": {
+      "tp": 200,
+      "tn": 16713,
+      "fp": 517,
+      "fn": 22234,
+      "n": 39664,
+      "precision": 0.2789,
+      "recall": 0.0089,
+      "f1": 0.0172,
+      "accuracy": 0.4264,
+      "fpr": 0.03,
+      "recall_ci95": [
+        0.8,
+        1.0
+      ],
+      "fpr_ci95": [
+        2.8,
+        3.3
+      ],
+      "attack_flows": 22434,
+      "benign_flows": 17230,
+      "roc_auc": 0.9121
+    },
+    "sparta": {
+      "tp": 14116,
+      "tn": 75038,
+      "fp": 2164,
+      "fn": 0,
+      "n": 91318,
+      "precision": 0.8671,
+      "recall": 1.0,
+      "f1": 0.9288,
+      "accuracy": 0.9763,
+      "fpr": 0.028,
+      "recall_ci95": [
+        100.0,
+        100.0
+      ],
+      "fpr_ci95": [
+        2.7,
+        2.9
+      ],
+      "attack_flows": 14116,
+      "benign_flows": 77202,
+      "roc_auc": 0.9796
+    },
+    "mqtt_bruteforce": {
+      "tp": 14542,
+      "tn": 1235,
+      "fp": 917,
+      "fn": 2,
+      "n": 16696,
+      "precision": 0.9407,
+      "recall": 0.9999,
+      "f1": 0.9694,
+      "accuracy": 0.945,
+      "fpr": 0.4261,
+      "recall_ci95": [
+        99.9,
+        100.0
+      ],
+      "fpr_ci95": [
+        40.5,
+        44.7
+      ],
+      "attack_flows": 14544,
+      "benign_flows": 2152,
+      "roc_auc": 0.7209
+    }
+  },
+  "leakage_checks": {
+    "train_calibration_client_overlap": 0,
+    "test_benign_vectors_identical_to_train_pct": 0.0,
+    "test_attack_vectors_identical_to_train_pct": 0.0
+  },
+  "limitations": [
+    "Dataset simulado de red IoT (MQTT sobre Ethernet/TCP-UDP); no contiene Wi-Fi, TLS ni las CVE de Mbed TLS.",
+    "Ataques: escaneos (TCP ACK, UDP), fuerza bruta SSH (sparta) y fuerza bruta MQTT; NO equivalen a A1/A2 locales.",
+    "Sin marca temporal en las características: no se puede particionar por tiempo.",
+    "Un único atacante (192.168.2.5); los flujos benignos de prueba provienen de las mismas capturas de ataque.",
+    "Las características de flujo no se alinean con real_session_features.csv; no se comparan cifras entre experimentos."
+  ]
+}

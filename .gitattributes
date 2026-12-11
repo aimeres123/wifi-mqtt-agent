@@ -1,0 +1,8 @@
+# Windows necesita los scripts con saltos de línea CRLF.
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+# Archivos binarios: Git no debe modificarlos.
+*.pcapng binary
+*.pcap binary
+*.joblib binary
+*.png binary

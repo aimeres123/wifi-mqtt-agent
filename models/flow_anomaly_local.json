@@ -1,0 +1,12 @@
+{
+  "threshold": 0.16031944531730674,
+  "features": [
+    "duration_s",
+    "mean_iat_s",
+    "pkts_per_s"
+  ],
+  "quantile": 0.99,
+  "training_flows": 35,
+  "trained_on": "todas las conexiones benignas locales (35 sesiones)",
+  "label_source": "sessions.csv + batch_plan.csv"
+}

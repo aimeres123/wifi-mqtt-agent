@@ -1,0 +1,42 @@
+[
+  {
+    "ip": "192.168.0.1",
+    "mac": "40:33:06:1c:aa:af",
+    "open_ports": [],
+    "ssdp": {
+      "server": "Linux/3.18.21, UPnP/1.0, Portable SDK for UPnP devices/1.6.20",
+      "location": "http://192.168.0.1:49153/gatedesc.xml",
+      "st": "upnp:rootdevice",
+      "usn": "uuid:8d3c2f99-46ee-4134-b784-4d67a5cb0d6a::upnp:rootdevice"
+    }
+  },
+  {
+    "ip": "192.168.0.3",
+    "mac": "8c:5f:ad:ff:ee:d8",
+    "open_ports": [],
+    "ssdp": {}
+  },
+  {
+    "ip": "192.168.0.4",
+    "mac": "04:5d:4b:24:e3:0d",
+    "open_ports": [],
+    "ssdp": {
+      "server": "Linux/4.9.125, UPnP/1.0, Chromecast/1.6.18",
+      "location": "http://192.168.0.4:8008/ssdp/device-desc.xml",
+      "st": "upnp:rootdevice",
+      "usn": "uuid:af305517-eabc-dcc2-5634-27c29cb05b0d::upnp:rootdevice"
+    }
+  },
+  {
+    "ip": "192.168.0.15",
+    "mac": "28:ea:0b:ac:b0:41",
+    "open_ports": [],
+    "ssdp": {}
+  },
+  {
+    "ip": "192.168.0.19",
+    "mac": "c0:4a:00:79:49:1f",
+    "open_ports": [],
+    "ssdp": {}
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "detector": "Solo reglas",
+    "precision_pct": 87.03703703703704,
+    "recall_pct": 78.33333333333333,
+    "f1_pct": 82.45614035087719,
+    "accuracy_pct": 91.66666666666666,
+    "fpr_pct": 3.888888888888889,
+    "tn": 173,
+    "fp": 7,
+    "fn": 13,
+    "tp": 47
+  },
+  {
+    "detector": "Solo Isolation Forest",
+    "precision_pct": 42.028985507246375,
+    "recall_pct": 48.333333333333336,
+    "f1_pct": 44.96124031007752,
+    "accuracy_pct": 70.41666666666667,
+    "fpr_pct": 22.22222222222222,
+    "tn": 140,
+    "fp": 40,
+    "fn": 31,
+    "tp": 29
+  },
+  {
+    "detector": "Sistema híbrido",
+    "precision_pct": 85.29411764705883,
+    "recall_pct": 96.66666666666667,
+    "f1_pct": 90.625,
+    "accuracy_pct": 95.0,
+    "fpr_pct": 5.555555555555555,
+    "tn": 170,
+    "fp": 10,
+    "fn": 2,
+    "tp": 58
+  }
+]

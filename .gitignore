@@ -1,0 +1,11 @@
+# Se excluye solo lo que se genera en cada PC.
+# Modelos, capturas, certificados y resultados del proyecto SÍ se suben,
+# porque el agente los necesita para funcionar al descargarlo.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit_runtime/
+results/web_runs/
+results/web_tests/
+src/*.egg-info/

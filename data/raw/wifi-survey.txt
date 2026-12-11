@@ -1,0 +1,249 @@
+ 
+Nombre de interfaz : Wi-Fi 
+Actualmente hay 11 redes visibles. 
+
+SSID 1 : 
+    Tipo de red             : Infraestructura
+    Autenticación           : WPA2-Personal
+    Cifrado                 : CCMP 
+    BSSID 1                 : 8e:90:2d:af:ac:7f
+         Señal             : 45%  
+         Tipo de radio         : 802.11n
+         Banda               : 2,4 GHz
+         Canal            : 11 
+mscs QoS          admitidos: 0
+         Asignación de QoS admitida: 0
+  Velocidades básicas (Mbps): 1 2 5.5 11
+    Otras velocidades (Mbps): 6 9 12 18 24 36 48 54
+    BSSID 2                 : 2e:ec:f7:ca:65:2d
+         Señal             : 59%  
+         Tipo de radio         : 802.11ax
+         Banda               : 2,4 GHz
+         Canal            : 4 
+         Carga Bss:
+             Estaciones conectadas:          0
+             Uso del canal:          79 (30 %)
+             Capacidad disponible media: 31250 (1000000 us/s)
+mscs QoS          admitidos: 1
+         Asignación de QoS admitida: 0
+  Velocidades básicas (Mbps): 1 2 5.5 11
+    Otras velocidades (Mbps): 6 9 12 18 24 36 48 54
+    BSSID 3                 : 2e:ec:f7:57:b7:ca
+         Señal             : 69%  
+         Tipo de radio         : 802.11ax
+         Banda               : 2,4 GHz
+         Canal            : 4 
+         Carga Bss:
+             Estaciones conectadas:          0
+             Uso del canal:          79 (30 %)
+             Capacidad disponible media: 31250 (1000000 us/s)
+mscs QoS          admitidos: 1
+         Asignación de QoS admitida: 0
+  Velocidades básicas (Mbps): 1 2 5.5 11
+    Otras velocidades (Mbps): 6 9 12 18 24 36 48 54
+    BSSID 4                 : 2e:ec:f7:cc:14:ff
+         Señal             : 57%  
+         Tipo de radio         : 802.11ax
+         Banda               : 2,4 GHz
+         Canal            : 4 
+         Carga Bss:
+             Estaciones conectadas:          0
+             Uso del canal:          91 (35 %)
+             Capacidad disponible media: 31250 (1000000 us/s)
+mscs QoS          admitidos: 1
+         Asignación de QoS admitida: 0
+  Velocidades básicas (Mbps): 1 2 5.5 11
+    Otras velocidades (Mbps): 6 9 12 18 24 36 48 54
+
+SSID 2 : RED_02
+    Tipo de red             : Infraestructura
+    Autenticación           : WPA2-Personal
+    Cifrado                 : CCMP 
+    BSSID 1                 : 8c:5f:ad:80:5c:35
+         Señal             : 90%  
+         Tipo de radio         : 802.11n
+         Banda               : 2,4 GHz
+         Canal            : 5 
+         Carga Bss:
+             Estaciones conectadas:          1
+             Uso del canal:          5 (1 %)
+             Capacidad disponible media: 0 (0 us/s)
+mscs QoS          admitidos: 0
+         Asignación de QoS admitida: 0
+  Velocidades básicas (Mbps): 1 2 5.5 11
+    Otras velocidades (Mbps): 6 9 12 18 24 36 48 54
+
+SSID 3 : RED_03
+    Tipo de red             : Infraestructura
+    Autenticación           : WPA2-Personal
+    Cifrado                 : CCMP 
+    BSSID 1                 : 20:08:89:fd:97:23
+         Señal             : 46%  
+         Tipo de radio         : 802.11n
+         Banda               : 2,4 GHz
+         Canal            : 6 
+         Carga Bss:
+             Estaciones conectadas:          0
+             Uso del canal:          88 (34 %)
+             Capacidad disponible media: 31250 (1000000 us/s)
+mscs QoS          admitidos: 0
+         Asignación de QoS admitida: 0
+  Velocidades básicas (Mbps): 1 2 5.5 11
+    Otras velocidades (Mbps): 6 9 12 18 24 36 48 54
+
+SSID 4 : RED_04
+    Tipo de red             : Infraestructura
+    Autenticación           : WPA3-Personal
+    Cifrado                 : CCMP 
+    BSSID 1                 : 2c:ec:f7:d2:71:32
+         Señal             : 69%  
+         Tipo de radio         : 802.11ax
+         Banda               : 2,4 GHz
+         Canal            : 4 
+         Detalles            :  (Compatible con H2E) 
+         Carga Bss:
+             Estaciones conectadas:          0
+             Uso del canal:          78 (30 %)
+             Capacidad disponible media: 31250 (1000000 us/s)
+mscs QoS          admitidos: 1
+         Asignación de QoS admitida: 0
+  Velocidades básicas (Mbps): 1 2 5.5 11
+    Otras velocidades (Mbps): 6 9 12 18 24 36 48 54
+
+SSID 5 : RED_05
+    Tipo de red             : Infraestructura
+    Autenticación           : WPA3-Personal
+    Cifrado                 : CCMP 
+    BSSID 1                 : 2c:ec:f7:c4:69:e8
+         Señal             : 59%  
+         Tipo de radio         : 802.11ax
+         Banda               : 2,4 GHz
+         Canal            : 4 
+         Detalles            :  (Compatible con H2E) 
+         Carga Bss:
+             Estaciones conectadas:          0
+             Uso del canal:          94 (36 %)
+             Capacidad disponible media: 31250 (1000000 us/s)
+mscs QoS          admitidos: 1
+         Asignación de QoS admitida: 0
+  Velocidades básicas (Mbps): 1 2 5.5 11
+    Otras velocidades (Mbps): 6 9 12 18 24 36 48 54
+
+SSID 6 : RED_06
+    Tipo de red             : Infraestructura
+    Autenticación           : WPA2-Personal
+    Cifrado                 : CCMP 
+    BSSID 1                 : 8c:5f:ad:0c:8e:33
+         Señal             : 67%  
+         Tipo de radio         : 802.11n
+         Banda               : 2,4 GHz
+         Canal            : 5 
+         Carga Bss:
+             Estaciones conectadas:          0
+             Uso del canal:          127 (49 %)
+             Capacidad disponible media: 0 (0 us/s)
+mscs QoS          admitidos: 0
+         Asignación de QoS admitida: 0
+  Velocidades básicas (Mbps): 1 2 5.5 11
+    Otras velocidades (Mbps): 6 9 12 18 24 36 48 54
+    BSSID 2                 : 8c:5f:ad:52:0a:6d
+         Señal             : 48%  
+         Tipo de radio         : 802.11n
+         Banda               : 2,4 GHz
+         Canal            : 5 
+         Carga Bss:
+             Estaciones conectadas:          0
+             Uso del canal:          4 (1 %)
+             Capacidad disponible media: 0 (0 us/s)
+mscs QoS          admitidos: 0
+         Asignación de QoS admitida: 0
+  Velocidades básicas (Mbps): 1 2 5.5 11
+    Otras velocidades (Mbps): 6 9 12 18 24 36 48 54
+
+SSID 7 : RED_07
+    Tipo de red             : Infraestructura
+    Autenticación           : WPA2-Personal
+    Cifrado                 : CCMP 
+    BSSID 1                 : 30:40:74:e8:ac:7b
+         Señal             : 57%  
+         Tipo de radio         : 802.11n
+         Banda               : 2,4 GHz
+         Canal            : 9 
+         Carga Bss:
+             Estaciones conectadas:          0
+             Uso del canal:          33 (12 %)
+             Capacidad disponible media: 31250 (1000000 us/s)
+mscs QoS          admitidos: 0
+         Asignación de QoS admitida: 0
+  Velocidades básicas (Mbps): 1 2 5.5 11
+    Otras velocidades (Mbps): 6 9 12 18 24 36 48 54
+
+SSID 8 : RED_08 
+    Tipo de red             : Infraestructura
+    Autenticación           : WPA3-Personal
+    Cifrado                 : CCMP 
+    BSSID 1                 : 38:91:48:f6:b8:ed
+         Señal             : 59%  
+         Tipo de radio         : 802.11ax
+         Banda               : 2,4 GHz
+         Canal            : 7 
+         Detalles            :  (Compatible con H2E) 
+         Carga Bss:
+             Estaciones conectadas:          4
+             Uso del canal:          0 (0 %)
+             Capacidad disponible media: 31250 (1000000 us/s)
+mscs QoS          admitidos: 0
+         Asignación de QoS admitida: 0
+  Velocidades básicas (Mbps): 1 2 5.5 11
+    Otras velocidades (Mbps): 6 9 12 18 24 36 48 54
+
+SSID 9 : RED_09
+    Tipo de red             : Infraestructura
+    Autenticación           : WPA2-Personal
+    Cifrado                 : CCMP 
+    BSSID 1                 : 28:57:3a:df:70:a8
+         Señal             : 57%  
+         Tipo de radio         : 802.11n
+         Banda               : 2,4 GHz
+         Canal            : 1 
+         Carga Bss:
+             Estaciones conectadas:          0
+             Uso del canal:          181 (70 %)
+             Capacidad disponible media: 0 (0 us/s)
+mscs QoS          admitidos: 0
+         Asignación de QoS admitida: 0
+  Velocidades básicas (Mbps): 1 2 5.5 11
+    Otras velocidades (Mbps): 6 9 12 18 24 36 48 54
+
+SSID 10 : RED_10
+    Tipo de red             : Infraestructura
+    Autenticación           : WPA2-Personal
+    Cifrado                 : CCMP 
+    BSSID 1                 : 20:08:89:b1:42:a8
+         Señal             : 55%  
+         Tipo de radio         : 802.11n
+         Banda               : 2,4 GHz
+         Canal            : 6 
+         Carga Bss:
+             Estaciones conectadas:          0
+             Uso del canal:          74 (29 %)
+             Capacidad disponible media: 31250 (1000000 us/s)
+mscs QoS          admitidos: 0
+         Asignación de QoS admitida: 0
+  Velocidades básicas (Mbps): 1 2 5.5 11
+    Otras velocidades (Mbps): 6 9 12 18 24 36 48 54
+
+SSID 11 : RED_11
+    Tipo de red             : Infraestructura
+    Autenticación           : WPA2-Personal
+    Cifrado                 : CCMP 
+    BSSID 1                 : a6:97:5c:b1:02:c1
+         Señal             : 46%  
+         Tipo de radio         : 802.11n
+         Banda               : 2,4 GHz
+         Canal            : 5 
+mscs QoS          admitidos: 0
+         Asignación de QoS admitida: 0
+  Velocidades básicas (Mbps): 1 2 5.5 11
+    Otras velocidades (Mbps): 6 9 12 18 24 36 48 54
+

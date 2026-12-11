@@ -1,0 +1,21 @@
+{
+  "observations": 2,
+  "true_positives": 2,
+  "true_negatives": 0,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "precision_pct": 100.0,
+  "recall_pct": 100.0,
+  "f1_pct": 100.0,
+  "accuracy_pct": 100.0,
+  "fpr_pct": 0.0,
+  "thresholds": {
+    "publish_rate": 300.0,
+    "publish_interval_ms": 150.0,
+    "connection_count": 4,
+    "connections_per_minute": 5.0,
+    "flow_duration_seconds": 1.0
+  },
+  "evaluation_scope": "Diagnostico exploratorio sobre las capturas consolidadas.",
+  "warning": "Las reglas se dise?aron usando estas mismas capturas. Estos resultados no representan una evaluacion independiente ni demuestran generalizacion."
+}

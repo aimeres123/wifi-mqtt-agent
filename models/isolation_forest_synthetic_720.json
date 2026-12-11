@@ -1,0 +1,15 @@
+{
+  "algorithm": "StandardScaler + IsolationForest",
+  "training_rows": 320,
+  "training_benign_rows": 320,
+  "validation_rows": 160,
+  "seed": 42,
+  "threshold_selection": "F1 en validación; desempate por menor FPR",
+  "model_validation": {
+    "validation_f1": 0.4470588235294118,
+    "validation_precision": 0.4222222222222222,
+    "validation_recall": 0.475,
+    "validation_fpr": 0.21666666666666667
+  },
+  "hybrid_validation_f1": 0.9176470588235294
+}

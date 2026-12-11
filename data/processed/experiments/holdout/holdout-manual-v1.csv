@@ -1,0 +1,6 @@
+﻿capture_id,scenario_id,scenario,security_profile,behavior_label,label_scope,source_label_scope,observation_unit,capture_duration_s,publish_count,max_publish_rate_per_minute_5s,mean_intra_stream_publish_interval_ms,connection_count,connections_per_minute,mean_flow_observed_duration_s
+20261201T235601Z-open-e7e02a4b,HOLDOUT-20261201T235601Z-open-e7e02a4b,BENIGN,OPEN,0,session,manual_lab_log,capture_session,22.0,40,240.0,250.92433660458295,1,2.7272727272727275,10.149893522262573
+20261202T023203Z-open-b7021231,HOLDOUT-20261202T023203Z-open-b7021231,BENIGN,OPEN,0,session,manual_lab_log,capture_session,32.0,40,120.0,500.9293372814472,1,1.875,20.15741205215454
+20261202T023322Z-open-5c89700d,HOLDOUT-20261202T023322Z-open-5c89700d,BENIGN,OPEN,0,session,manual_lab_log,capture_session,32.0,20,60.0,1000.9378759484542,1,1.875,20.120687007904053
+A1-holdout-high-frequency,HOLDOUT-A1-holdout-high-frequency,A1_HIGH_FREQUENCY,OPEN,1,session,manual_lab_log,capture_session,30.0,30,360.0,80.89837534674282,1,2.0,2.5286898612976074
+A2-holdout-short-connections,HOLDOUT-A2-holdout-short-connections,A2_SHORT_LIVED_CONNECTIONS,OPEN,1,session,manual_lab_log,capture_session,30.0,10,48.0,121.09603881835938,5,10.0,0.3435483455657959

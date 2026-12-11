@@ -1,0 +1,890 @@
+[
+  {
+    "capture": "mqtt-auth-1884",
+    "port": 1884,
+    "profile": "AUTH",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 173,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 1
+  },
+  {
+    "capture": "mqtt-insecure-1883",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 173,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "mqtt-tls-8883",
+    "port": 8883,
+    "profile": "TLS",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 183,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0,
+    "tls": {
+      "client_hellos": 1,
+      "server_hellos": 1,
+      "negotiated": [
+        [
+          "TLS1.3"
+        ]
+      ],
+      "cipher_suites_selected": [
+        "0x1302"
+      ]
+    }
+  },
+  {
+    "capture": "20261201T202403Z-open-f9d1e623",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 173,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261201T202908Z-auth-3099e1e5",
+    "port": 1884,
+    "profile": "AUTH",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 173,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 1
+  },
+  {
+    "capture": "20261201T203027Z-tls-5289fe0a",
+    "port": 8883,
+    "profile": "TLS",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 183,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0,
+    "tls": {
+      "client_hellos": 1,
+      "server_hellos": 1,
+      "negotiated": [
+        [
+          "TLS1.3"
+        ]
+      ],
+      "cipher_suites_selected": [
+        "0x1302"
+      ]
+    }
+  },
+  {
+    "capture": "20261201T203955Z-open-2b3dc72a",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 93,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261201T204122Z-open-70254921",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 177,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261201T204331Z-open-7919b62f",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 177,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261201T211447Z-open-54955a31",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 177,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261201T211739Z-open-d2e5389c",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 253,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261201T212330Z-open-2e14dbd8",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 173,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261201T212535Z-auth-d33ff2b0",
+    "port": 1884,
+    "profile": "AUTH",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 83,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 1
+  },
+  {
+    "capture": "20261201T215237Z-auth-0a05a05e",
+    "port": 1884,
+    "profile": "AUTH",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 93,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 1
+  },
+  {
+    "capture": "20261201T215503Z-auth-c56a0374",
+    "port": 1884,
+    "profile": "AUTH",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 177,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 1
+  },
+  {
+    "capture": "20261201T215733Z-auth-bda33331",
+    "port": 1884,
+    "profile": "AUTH",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 253,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 1
+  },
+  {
+    "capture": "20261201T215906Z-auth-ca14249a",
+    "port": 1884,
+    "profile": "AUTH",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 173,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 1
+  },
+  {
+    "capture": "20261201T220027Z-tls-b6975ceb",
+    "port": 8883,
+    "profile": "TLS",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 103,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0,
+    "tls": {
+      "client_hellos": 1,
+      "server_hellos": 1,
+      "negotiated": [
+        [
+          "TLS1.3"
+        ]
+      ],
+      "cipher_suites_selected": [
+        "0x1302"
+      ]
+    }
+  },
+  {
+    "capture": "20261201T220127Z-tls-fc06e170",
+    "port": 8883,
+    "profile": "TLS",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 187,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0,
+    "tls": {
+      "client_hellos": 1,
+      "server_hellos": 1,
+      "negotiated": [
+        [
+          "TLS1.3"
+        ]
+      ],
+      "cipher_suites_selected": [
+        "0x1302"
+      ]
+    }
+  },
+  {
+    "capture": "20261201T220421Z-tls-705f0d67",
+    "port": 8883,
+    "profile": "TLS",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 263,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0,
+    "tls": {
+      "client_hellos": 1,
+      "server_hellos": 1,
+      "negotiated": [
+        [
+          "TLS1.3"
+        ]
+      ],
+      "cipher_suites_selected": [
+        "0x1302"
+      ]
+    }
+  },
+  {
+    "capture": "20261201T222112Z-tls-dfa59697",
+    "port": 8883,
+    "profile": "TLS",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 183,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0,
+    "tls": {
+      "client_hellos": 1,
+      "server_hellos": 1,
+      "negotiated": [
+        [
+          "TLS1.3"
+        ]
+      ],
+      "cipher_suites_selected": [
+        "0x1302"
+      ]
+    }
+  },
+  {
+    "capture": "20261201T235601Z-open-e7e02a4b",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 173,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261201T235659Z-open-f782f02d",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 173,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261201T235905Z-open-eea06431",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 93,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261202T021907Z-open-ec476068",
+    "port": null,
+    "profile": "DESCONOCIDO",
+    "clients": [],
+    "tcp_streams": 0,
+    "tcp_packets": 0,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261202T021910Z-open-9b5a1f60",
+    "port": null,
+    "profile": "DESCONOCIDO",
+    "clients": [],
+    "tcp_streams": 0,
+    "tcp_packets": 0,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261202T021913Z-auth-900f7a70",
+    "port": 1884,
+    "profile": "AUTH",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 181,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 1
+  },
+  {
+    "capture": "20261202T021931Z-auth-216c61ed",
+    "port": 1884,
+    "profile": "AUTH",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 165,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 1
+  },
+  {
+    "capture": "20261202T021950Z-auth-c85e8d8b",
+    "port": 1884,
+    "profile": "AUTH",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 93,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 1
+  },
+  {
+    "capture": "20261202T022021Z-tls-d24fc1c4",
+    "port": 8883,
+    "profile": "TLS",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 111,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0,
+    "tls": {
+      "client_hellos": 1,
+      "server_hellos": 1,
+      "negotiated": [
+        [
+          "TLS1.3"
+        ]
+      ],
+      "cipher_suites_selected": [
+        "0x1302"
+      ]
+    }
+  },
+  {
+    "capture": "20261202T022046Z-tls-0496fe84",
+    "port": 8883,
+    "profile": "TLS",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 143,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0,
+    "tls": {
+      "client_hellos": 1,
+      "server_hellos": 1,
+      "negotiated": [
+        [
+          "TLS1.3"
+        ]
+      ],
+      "cipher_suites_selected": [
+        "0x1302"
+      ]
+    }
+  },
+  {
+    "capture": "20261202T022154Z-auth-1ebb9131",
+    "port": 1884,
+    "profile": "AUTH",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 225,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 1
+  },
+  {
+    "capture": "20261202T022214Z-tls-74e2b97a",
+    "port": 8883,
+    "profile": "TLS",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 103,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0,
+    "tls": {
+      "client_hellos": 1,
+      "server_hellos": 1,
+      "negotiated": [
+        [
+          "TLS1.3"
+        ]
+      ],
+      "cipher_suites_selected": [
+        "0x1302"
+      ]
+    }
+  },
+  {
+    "capture": "20261202T022302Z-open-f3d4f7f7",
+    "port": null,
+    "profile": "DESCONOCIDO",
+    "clients": [],
+    "tcp_streams": 0,
+    "tcp_packets": 0,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261202T022305Z-open-d3afaa94",
+    "port": null,
+    "profile": "DESCONOCIDO",
+    "clients": [],
+    "tcp_streams": 0,
+    "tcp_packets": 0,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261202T022308Z-auth-ddf4b7cf",
+    "port": 1884,
+    "profile": "AUTH",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 125,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 1
+  },
+  {
+    "capture": "20261202T022345Z-tls-a0d730a3",
+    "port": 8883,
+    "profile": "TLS",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 75,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0,
+    "tls": {
+      "client_hellos": 1,
+      "server_hellos": 1,
+      "negotiated": [
+        [
+          "TLS1.3"
+        ]
+      ],
+      "cipher_suites_selected": [
+        "0x1302"
+      ]
+    }
+  },
+  {
+    "capture": "20261202T022426Z-auth-03b2052e",
+    "port": 1884,
+    "profile": "AUTH",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 241,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 1
+  },
+  {
+    "capture": "20261202T022445Z-auth-00adb00f",
+    "port": 1884,
+    "profile": "AUTH",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 93,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 1
+  },
+  {
+    "capture": "20261202T022510Z-open-7c91c2da",
+    "port": null,
+    "profile": "DESCONOCIDO",
+    "clients": [],
+    "tcp_streams": 0,
+    "tcp_packets": 0,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261202T022513Z-auth-ba8f1398",
+    "port": 1884,
+    "profile": "AUTH",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 53,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 1
+  },
+  {
+    "capture": "20261202T022544Z-auth-560bf76a",
+    "port": 1884,
+    "profile": "AUTH",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 81,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 1
+  },
+  {
+    "capture": "20261202T022630Z-open-fc2c100c",
+    "port": null,
+    "profile": "DESCONOCIDO",
+    "clients": [],
+    "tcp_streams": 0,
+    "tcp_packets": 0,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261202T022633Z-auth-793a8862",
+    "port": 1884,
+    "profile": "AUTH",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 73,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 1
+  },
+  {
+    "capture": "20261202T022711Z-open-77a02264",
+    "port": null,
+    "profile": "DESCONOCIDO",
+    "clients": [],
+    "tcp_streams": 0,
+    "tcp_packets": 0,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261202T022714Z-tls-79587b30",
+    "port": 8883,
+    "profile": "TLS",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 71,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0,
+    "tls": {
+      "client_hellos": 1,
+      "server_hellos": 1,
+      "negotiated": [
+        [
+          "TLS1.3"
+        ]
+      ],
+      "cipher_suites_selected": [
+        "0x1302"
+      ]
+    }
+  },
+  {
+    "capture": "20261202T022734Z-open-4e5b4ef2",
+    "port": null,
+    "profile": "DESCONOCIDO",
+    "clients": [],
+    "tcp_streams": 0,
+    "tcp_packets": 0,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261202T022737Z-open-781ea5a3",
+    "port": null,
+    "profile": "DESCONOCIDO",
+    "clients": [],
+    "tcp_streams": 0,
+    "tcp_packets": 0,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261202T022740Z-tls-c3c9b69b",
+    "port": 8883,
+    "profile": "TLS",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 107,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0,
+    "tls": {
+      "client_hellos": 1,
+      "server_hellos": 1,
+      "negotiated": [
+        [
+          "TLS1.3"
+        ]
+      ],
+      "cipher_suites_selected": [
+        "0x1302"
+      ]
+    }
+  },
+  {
+    "capture": "20261202T022822Z-open-72243c23",
+    "port": null,
+    "profile": "DESCONOCIDO",
+    "clients": [],
+    "tcp_streams": 0,
+    "tcp_packets": 0,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261202T023203Z-open-b7021231",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 173,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "20261202T023322Z-open-5c89700d",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 93,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "A1-holdout-high-frequency",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 133,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "A1-open-high-frequency-02",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 173,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "A1-open-high-frequency-03",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 173,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "A1-open-high-frequency-04",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 173,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "A1-open-high-frequency-05",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 1,
+    "tcp_packets": 133,
+    "mqtt_connects_clear": 1,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "A2-holdout-short-connections",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 5,
+    "tcp_packets": 105,
+    "mqtt_connects_clear": 5,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "A2-open-reconnections-01",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 5,
+    "tcp_packets": 125,
+    "mqtt_connects_clear": 5,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "A2-open-reconnections-02",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 4,
+    "tcp_packets": 84,
+    "mqtt_connects_clear": 4,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "A2-open-reconnections-03",
+    "port": 1883,
+    "profile": "OPEN",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 6,
+    "tcp_packets": 126,
+    "mqtt_connects_clear": 6,
+    "connect_with_credentials": 0
+  },
+  {
+    "capture": "resumption-lab-01",
+    "port": 8883,
+    "profile": "TLS",
+    "clients": [
+      "127.0.0.1"
+    ],
+    "tcp_streams": 3,
+    "tcp_packets": 59,
+    "mqtt_connects_clear": 0,
+    "connect_with_credentials": 0,
+    "tls": {
+      "client_hellos": 3,
+      "server_hellos": 3,
+      "negotiated": [
+        [
+          "TLS1.3"
+        ],
+        [
+          "TLS1.3"
+        ],
+        [
+          "TLS1.3"
+        ]
+      ],
+      "cipher_suites_selected": [
+        "0x1302",
+        "0x1302",
+        "0x1302"
+      ]
+    }
+  }
+]

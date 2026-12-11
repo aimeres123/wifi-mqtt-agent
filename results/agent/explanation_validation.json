@@ -1,0 +1,17 @@
+{
+  "findings_checked": 76,
+  "findings_with_problems": 0,
+  "pass_rate_pct": 100.0,
+  "problems": {},
+  "kinds_covered": [
+    "BEHAVIOR_HIGH_PUBLISH_FREQUENCY",
+    "BEHAVIOR_SHORT_CONNECTIONS",
+    "CVE_2025_66442_NOT_ASSESSABLE",
+    "FLOW_ANOMALY_TIMING",
+    "MQTT_CREDENTIALS_IN_CLEAR",
+    "MQTT_PLAINTEXT_NO_AUTH",
+    "TLS_NO_RESUMPTION",
+    "TLS_RESUMPTION_OBSERVED",
+    "WIFI_WPA2"
+  ]
+}

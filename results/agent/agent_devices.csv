@@ -1,0 +1,69 @@
+﻿capture,profile,port,device_key,client_id,mqtt_version,keepalive_s,clean_session,username_flag,tls_ja3,connections,publishes,publish_rate_per_min,mean_publish_interval_ms,mean_payload_bytes,topics,device_type_guess,type_basis
+mqtt-auth-1884,AUTH,1884,iot-demo-4bbf9719,iot-demo-4bbf9719,4,30,True,True,,1,40,119.8,500.8,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+mqtt-insecure-1883,OPEN,1883,iot-demo-a3099f0c,iot-demo-a3099f0c,4,30,True,False,,1,40,119.8,500.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+mqtt-tls-8883,TLS,8883,tls-dbb158bbf02c,,,,,,dbb158bbf02cb040164d288c9b1d8492,1,0,,,,,no determinable (carga cifrada),TLS: tópicos y client_id no visibles
+20261201T202403Z-open-f9d1e623,OPEN,1883,iot-demo-509ca758,iot-demo-509ca758,4,30,True,False,,1,40,119.8,500.8,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261201T202908Z-auth-3099e1e5,AUTH,1884,iot-demo-d10e522d,iot-demo-d10e522d,4,30,True,True,,1,40,119.8,500.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261201T203027Z-tls-5289fe0a,TLS,8883,tls-dbb158bbf02c,,,,,,dbb158bbf02cb040164d288c9b1d8492,1,0,,,,,no determinable (carga cifrada),TLS: tópicos y client_id no visibles
+20261201T203955Z-open-2b3dc72a,OPEN,1883,iot-demo-484b1a2f,iot-demo-484b1a2f,4,30,True,False,,1,20,59.9,1000.9,136.6,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261201T204122Z-open-70254921,OPEN,1883,iot-demo-59d8b790,iot-demo-59d8b790,4,30,True,False,,1,40,59.9,1000.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261201T204331Z-open-7919b62f,OPEN,1883,iot-demo-375ae2f3,iot-demo-375ae2f3,4,30,True,False,,1,40,59.9,1000.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261201T211447Z-open-54955a31,OPEN,1883,iot-demo-08b531fa,iot-demo-08b531fa,4,30,True,False,,1,40,59.9,1000.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261201T211739Z-open-d2e5389c,OPEN,1883,iot-demo-9e01ba05,iot-demo-9e01ba05,4,30,True,False,,1,60,119.8,500.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261201T212330Z-open-2e14dbd8,OPEN,1883,iot-demo-bc277978,iot-demo-bc277978,4,30,True,False,,1,40,239.1,250.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261201T212535Z-auth-d33ff2b0,AUTH,1884,iot-demo-1c380502,iot-demo-1c380502,4,30,True,True,,1,19,59.9,1001.3,136.5,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261201T215237Z-auth-0a05a05e,AUTH,1884,iot-demo-0581b10e,iot-demo-0581b10e,4,30,True,True,,1,20,59.9,1001.0,136.6,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261201T215503Z-auth-c56a0374,AUTH,1884,iot-demo-ae3ef2a3,iot-demo-ae3ef2a3,4,30,True,True,,1,40,59.9,1000.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261201T215733Z-auth-bda33331,AUTH,1884,iot-demo-49eb830a,iot-demo-49eb830a,4,30,True,True,,1,60,119.8,500.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261201T215906Z-auth-ca14249a,AUTH,1884,iot-demo-2ad27d70,iot-demo-2ad27d70,4,30,True,True,,1,40,239.2,250.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261201T220027Z-tls-b6975ceb,TLS,8883,tls-dbb158bbf02c,,,,,,dbb158bbf02cb040164d288c9b1d8492,1,0,,,,,no determinable (carga cifrada),TLS: tópicos y client_id no visibles
+20261201T220127Z-tls-fc06e170,TLS,8883,tls-dbb158bbf02c,,,,,,dbb158bbf02cb040164d288c9b1d8492,1,0,,,,,no determinable (carga cifrada),TLS: tópicos y client_id no visibles
+20261201T220421Z-tls-705f0d67,TLS,8883,tls-dbb158bbf02c,,,,,,dbb158bbf02cb040164d288c9b1d8492,1,0,,,,,no determinable (carga cifrada),TLS: tópicos y client_id no visibles
+20261201T222112Z-tls-dfa59697,TLS,8883,tls-dbb158bbf02c,,,,,,dbb158bbf02cb040164d288c9b1d8492,1,0,,,,,no determinable (carga cifrada),TLS: tópicos y client_id no visibles
+20261201T235601Z-open-e7e02a4b,OPEN,1883,iot-demo-70c3b376,iot-demo-70c3b376,4,30,True,False,,1,40,239.1,250.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261201T235659Z-open-f782f02d,OPEN,1883,iot-demo-5c89825d,iot-demo-5c89825d,4,30,True,False,,1,40,119.8,500.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261201T235905Z-open-eea06431,OPEN,1883,iot-demo-c85a5680,iot-demo-c85a5680,4,30,True,False,,1,20,59.9,1000.9,136.6,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261202T021913Z-auth-900f7a70,AUTH,1884,iot-demo-cd8e270b,iot-demo-cd8e270b,4,30,True,True,,1,42,1226.3,48.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261202T021931Z-auth-216c61ed,AUTH,1884,iot-demo-f7197167,iot-demo-f7197167,4,30,True,True,,1,38,566.6,105.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261202T021950Z-auth-c85e8d8b,AUTH,1884,iot-demo-b8550d0c,iot-demo-b8550d0c,4,30,True,True,,1,20,77.8,771.0,136.6,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261202T022021Z-tls-d24fc1c4,TLS,8883,tls-dbb158bbf02c,,,,,,dbb158bbf02cb040164d288c9b1d8492,1,0,,,,,no determinable (carga cifrada),TLS: tópicos y client_id no visibles
+20261202T022046Z-tls-0496fe84,TLS,8883,tls-dbb158bbf02c,,,,,,dbb158bbf02cb040164d288c9b1d8492,1,0,,,,,no determinable (carga cifrada),TLS: tópicos y client_id no visibles
+20261202T022154Z-auth-1ebb9131,AUTH,1884,iot-demo-42ec7243,iot-demo-42ec7243,4,30,True,True,,1,53,770.1,77.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261202T022214Z-tls-74e2b97a,TLS,8883,tls-dbb158bbf02c,,,,,,dbb158bbf02cb040164d288c9b1d8492,1,0,,,,,no determinable (carga cifrada),TLS: tópicos y client_id no visibles
+20261202T022308Z-auth-ddf4b7cf,AUTH,1884,iot-demo-561e0357,iot-demo-561e0357,4,30,True,True,,1,28,77.8,771.0,136.7,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261202T022345Z-tls-a0d730a3,TLS,8883,tls-dbb158bbf02c,,,,,,dbb158bbf02cb040164d288c9b1d8492,1,0,,,,,no determinable (carga cifrada),TLS: tópicos y client_id no visibles
+20261202T022426Z-auth-03b2052e,AUTH,1884,iot-demo-79365b57,iot-demo-79365b57,4,30,True,True,,1,57,869.7,69.0,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261202T022445Z-auth-00adb00f,AUTH,1884,iot-demo-9e21d3db,iot-demo-9e21d3db,4,30,True,True,,1,20,127.4,470.8,136.6,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261202T022513Z-auth-ba8f1398,AUTH,1884,iot-demo-3fa8b182,iot-demo-3fa8b182,4,30,True,True,,1,10,37.7,1591.0,136.1,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261202T022544Z-auth-560bf76a,AUTH,1884,iot-demo-b18395ab,iot-demo-b18395ab,4,30,True,True,,1,16,31.1,1930.9,136.4,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261202T022633Z-auth-793a8862,AUTH,1884,iot-demo-ec73bff5,iot-demo-ec73bff5,4,30,True,True,,1,15,40.2,1490.9,136.4,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261202T022714Z-tls-79587b30,TLS,8883,tls-dbb158bbf02c,,,,,,dbb158bbf02cb040164d288c9b1d8492,1,0,,,,,no determinable (carga cifrada),TLS: tópicos y client_id no visibles
+20261202T022740Z-tls-c3c9b69b,TLS,8883,tls-dbb158bbf02c,,,,,,dbb158bbf02cb040164d288c9b1d8492,1,0,,,,,no determinable (carga cifrada),TLS: tópicos y client_id no visibles
+20261202T023203Z-open-b7021231,OPEN,1883,iot-demo-f6da6356,iot-demo-f6da6356,4,30,True,False,,1,40,119.8,500.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+20261202T023322Z-open-5c89700d,OPEN,1883,iot-demo-13048764,iot-demo-13048764,4,30,True,False,,1,20,59.9,1000.9,136.6,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A1-holdout-high-frequency,OPEN,1883,iot-demo-adfd89e3,iot-demo-adfd89e3,4,30,True,False,,1,30,741.7,80.9,136.7,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A1-open-high-frequency-02,OPEN,1883,iot-demo-40a0dc87,iot-demo-40a0dc87,4,30,True,False,,1,40,1178.1,50.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A1-open-high-frequency-03,OPEN,1883,iot-demo-f611e46a,iot-demo-f611e46a,4,30,True,False,,1,40,1179.1,50.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A1-open-high-frequency-04,OPEN,1883,iot-demo-ac6163fc,iot-demo-ac6163fc,4,30,True,False,,1,40,1179.0,50.9,136.8,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A1-open-high-frequency-05,OPEN,1883,iot-demo-c8f93e53,iot-demo-c8f93e53,4,30,True,False,,1,30,594.5,100.9,136.7,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-holdout-short-connections,OPEN,1883,iot-demo-7d9ea301,iot-demo-7d9ea301,4,30,True,False,,1,2,495.9,121.0,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-holdout-short-connections,OPEN,1883,iot-demo-34629d31,iot-demo-34629d31,4,30,True,False,,1,2,495.8,121.0,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-holdout-short-connections,OPEN,1883,iot-demo-424ad05c,iot-demo-424ad05c,4,30,True,False,,1,2,495.6,121.1,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-holdout-short-connections,OPEN,1883,iot-demo-b4942120,iot-demo-b4942120,4,30,True,False,,1,2,495.0,121.2,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-holdout-short-connections,OPEN,1883,iot-demo-de831f3f,iot-demo-de831f3f,4,30,True,False,,1,2,495.1,121.2,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-open-reconnections-01,OPEN,1883,iot-demo-177903cb,iot-demo-177903cb,4,30,True,False,,1,3,298.9,200.8,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-open-reconnections-01,OPEN,1883,iot-demo-c0e09369,iot-demo-c0e09369,4,30,True,False,,1,3,298.7,200.8,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-open-reconnections-01,OPEN,1883,iot-demo-4870b06a,iot-demo-4870b06a,4,30,True,False,,1,3,298.3,201.1,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-open-reconnections-01,OPEN,1883,iot-demo-eb372a94,iot-demo-eb372a94,4,30,True,False,,1,3,298.8,200.8,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-open-reconnections-01,OPEN,1883,iot-demo-be8b3e89,iot-demo-be8b3e89,4,30,True,False,,1,3,298.4,201.1,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-open-reconnections-02,OPEN,1883,iot-demo-e9d3868a,iot-demo-e9d3868a,4,30,True,False,,1,2,298.5,201.0,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-open-reconnections-02,OPEN,1883,iot-demo-2421c4d8,iot-demo-2421c4d8,4,30,True,False,,1,2,298.1,201.3,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-open-reconnections-02,OPEN,1883,iot-demo-e6b22cae,iot-demo-e6b22cae,4,30,True,False,,1,2,298.5,201.0,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-open-reconnections-02,OPEN,1883,iot-demo-0fb00535,iot-demo-0fb00535,4,30,True,False,,1,2,298.8,200.8,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-open-reconnections-03,OPEN,1883,iot-demo-5c6d6ba8,iot-demo-5c6d6ba8,4,30,True,False,,1,2,396.8,151.2,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-open-reconnections-03,OPEN,1883,iot-demo-7563cc56,iot-demo-7563cc56,4,30,True,False,,1,2,396.7,151.3,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-open-reconnections-03,OPEN,1883,iot-demo-62ca257b,iot-demo-62ca257b,4,30,True,False,,1,2,397.9,150.8,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-open-reconnections-03,OPEN,1883,iot-demo-91e1d9f0,iot-demo-91e1d9f0,4,30,True,False,,1,2,397.8,150.8,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-open-reconnections-03,OPEN,1883,iot-demo-452defb9,iot-demo-452defb9,4,30,True,False,,1,2,397.9,150.8,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+A2-open-reconnections-03,OPEN,1883,iot-demo-8c241b1c,iot-demo-8c241b1c,4,30,True,False,,1,2,396.8,151.2,136.0,lab/iot-demo-01/telemetry,sensor ambiental,palabra clave en tópico: «telemetry»
+resumption-lab-01,TLS,8883,tls-2ff342cadae6,,,,,,2ff342cadae61a6b95f4aaf7317ba5bd,3,0,,,,,no determinable (carga cifrada),TLS: tópicos y client_id no visibles

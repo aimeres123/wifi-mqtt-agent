@@ -1,0 +1,13 @@
+{
+  "test_events": 240,
+  "wall_time_total_seconds": 0.029076897999971152,
+  "wall_time_per_event_ms": 0.12115374166654647,
+  "process_cpu_time_seconds": 0.029082633999999885,
+  "rss_before_mb": 191.4296875,
+  "rss_after_mb": 191.671875,
+  "rss_delta_mb": 0.2421875,
+  "python_version": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "scikit_learn_version": "1.8.0",
+  "scope": "Scoring de la partición de prueba en una ejecución local; no incluye captura ni conexión al broker."
+}

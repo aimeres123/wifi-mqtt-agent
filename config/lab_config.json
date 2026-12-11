@@ -1,0 +1,27 @@
+{
+  "lab_name": "WiFi-MQTT Agent - local software lab",
+  "bind_address": "127.0.0.1",
+  "mqtt_listeners": {
+    "1883": "plaintext_without_authentication",
+    "1884": "plaintext_with_username_password",
+    "8883": "tls_with_username_password"
+  },
+  "capture": {
+    "preferred_interface": "Npcap loopback capture adapter",
+    "capture_filter": "tcp port 1883 or tcp port 1884 or tcp port 8883"
+  },
+  "dataset": {
+    "type": "synthetic",
+    "rows": 720,
+    "random_seed": 42,
+    "train_rows": 320,
+    "validation_rows": 160,
+    "test_rows": 240
+  },
+  "limitations": [
+    "No real 802.11 or WPA2/WPA3 frame capture in this phase",
+    "No physical IoT hardware in this phase",
+    "Wi-Fi reconnection feature is synthetic in this phase",
+    "No CVE exploitation or direct CVE confirmation"
+  ]
+}

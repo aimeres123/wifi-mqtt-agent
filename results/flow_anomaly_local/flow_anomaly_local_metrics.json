@@ -1,0 +1,60 @@
+{
+  "protocol": "E2: detector por conexión TCP (solo benigno en entrenamiento; LOSO para benignos)",
+  "features": [
+    "duration_s",
+    "mean_iat_s",
+    "pkts_per_s"
+  ],
+  "quantile": 0.99,
+  "labels_note": "etiquetas de batch_plan.csv cuando existen (4 sesiones AUTH que sessions.csv marca benignas son A1)",
+  "benign_sessions": 35,
+  "a1_sessions": 9,
+  "a2_sessions": 4,
+  "a2_streams": 20,
+  "loso_session_level": {
+    "benign_false_positives": 0,
+    "benign_sessions": 35,
+    "fpr": 0.0,
+    "fpr_ci95": [
+      0.0,
+      9.9
+    ],
+    "A1_detected": 9,
+    "A1_total": 9,
+    "A2_detected": 4,
+    "A2_total": 4,
+    "auc_A1_stream_level": 1.0,
+    "auc_A2_stream_level": 1.0,
+    "pooled": {
+      "tp": 13,
+      "fn": 0,
+      "fp": 0,
+      "tn": 35,
+      "precision": 1.0,
+      "recall": 1.0,
+      "recall_ci95": [
+        77.2,
+        100.0
+      ],
+      "f1": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "holdout_manual_v1_session_level": {
+    "tp": 2,
+    "tn": 3,
+    "fp": 0,
+    "fn": 0,
+    "train_benign_sessions": 32,
+    "n": 5,
+    "warning": "n=5; ilustrativo. Se entrena con más sesiones benignas que el holdout original (10)."
+  },
+  "limitations": [
+    "Capturas en loopback (127.0.0.1) de un solo PC: no son tramas Wi-Fi ni tráfico de dispositivos IoT reales.",
+    "A1 y A2 son escenarios generados por el autor; no hay ataques reales ni CVE.",
+    "Las 3 características (tiempo) se eligieron conociendo la naturaleza de A1/A2 (tasa y duración); un conjunto de 10 características incluyendo tamaños dio AUC A1=0.78 y 0/9 A1 detectados (dilución). Se compararon 4 conjuntos; no se afinó más.",
+    "El resultado depende del umbral (cuantil 0.99 fijado a priori): con otras características el margen era estrecho.",
+    "Un detector basado en tiempos equivale en la práctica a aprender el rango normal de tasa/duración; no detecta ataques lentos.",
+    "35 sesiones benignas y 13 anómalas: los intervalos de Wilson son amplios."
+  ]
+}

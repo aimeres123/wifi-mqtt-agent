@@ -1,0 +1,28 @@
+{
+  "input_file": "C:\\WiFi-MQTT-Agent\\data\\raw\\sessions\\20261201T202908Z-auth-3099e1e5.pcapng",
+  "generated_at_utc": "2026-12-01T20:29:41.968297+00:00",
+  "tshark_version": "TShark (Wireshark) 4.6.10 (v4.6.10-0-geac916f07299).",
+  "filter": "tcp.port == 1883 || tcp.port == 1884 || tcp.port == 8883",
+  "window_seconds": 5,
+  "packet_rows": 173,
+  "mqtt_decoded_packet_rows": 83,
+  "window_rows": 5,
+  "mqtt_message_type_counts": {
+    "PUBLISH": 40,
+    "PUBACK": 40,
+    "CONNECT": 1,
+    "CONNACK": 1,
+    "DISCONNECT": 1
+  },
+  "tls_record_content_type_counts": {},
+  "tls_application_data_record_count": 0,
+  "tls_application_data_record_bytes": 0,
+  "tls_parser_note": "For TLS listener port 8883, complete TLS record headers are also parsed from tcp.payload when TShark omits tls.record.content_type. This identifies record type/length only; it does not decrypt application data.",
+  "labels": "Not assigned. Correlate with the laboratory scenario log before supervised evaluation.",
+  "interpretation_limit": "Packet metadata from a local capture. Not proof of exploitation, WPA3 behavior, or Mbed TLS CVE exposure.",
+  "outputs": {
+    "packets_csv": "C:\\WiFi-MQTT-Agent\\data\\processed\\captures\\20261201T202908Z-auth-3099e1e5.packets.csv",
+    "windows_csv": "C:\\WiFi-MQTT-Agent\\data\\processed\\captures\\20261201T202908Z-auth-3099e1e5.windows.csv",
+    "manifest_json": "C:\\WiFi-MQTT-Agent\\data\\processed\\captures\\20261201T202908Z-auth-3099e1e5.manifest.json"
+  }
+}

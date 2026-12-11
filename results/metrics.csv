@@ -1,0 +1,4 @@
+detector,precision_pct,recall_pct,f1_pct,accuracy_pct,fpr_pct,tn,fp,fn,tp
+Solo reglas,87.0370,78.3333,82.4561,91.6667,3.8889,173,7,13,47
+Solo Isolation Forest,42.0290,48.3333,44.9612,70.4167,22.2222,140,40,31,29
+Sistema híbrido,85.2941,96.6667,90.6250,95.0000,5.5556,170,10,2,58

@@ -1,0 +1,18 @@
+WiFi-MQTT Agent — instantánea Wi-Fi local
+Fecha UTC: 2026-12-02T08:01:35.249758+00:00
+Fuente: netsh wlan show interfaces
+Alcance: interfaz del propio equipo; no es captura 802.11.
+
+
+Hay 1 interfaz en el sistema: 
+
+    Nombre                   : Wi-Fi
+    Descripción            : Realtek RTL8188EU Wireless LAN 802.11n USB 2.0 Network Adapter
+    GUID                   : 84f30f01-7ee4-4ead-b4fa-d459c00521bc
+    Dirección       : c0:4a:00:79:49:1f
+    Tipo de interfaz         : Principal
+    Estado                  : desconectado
+    Estado de radio           : Hardware Activado
+                             Software Activado
+
+
